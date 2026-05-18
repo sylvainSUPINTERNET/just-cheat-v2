@@ -4,4 +4,5 @@ cmake -B build -G "MinGW Makefiles"
 
 # or 
 
+
 cmake --build build ;; .\build\JustCheat.exe
